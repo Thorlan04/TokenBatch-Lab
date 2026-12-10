@@ -1,14 +1,14 @@
 {
   "status": "RECORD_VALIDATED",
-  "algorithm_name": "Stochastic-Gittins-Barrier-v239.2",
-  "sha256_signature": "374c90d679364149a5d9ab1392be6ee137ddcdb166f15920b5adb1bd91f22d5c",
-  "timestamp_utc": "2026-10-22 19:44:53 UTC",
+  "algorithm_name": "MarcelAI_MarcelAI_AST_GP_G244_4",
+  "sha256_signature": "1d685b611303593743633ec012cf8152b07957694a29db6411e1b9ccf2ed96e6",
+  "timestamp_utc": "2026-12-10 11:35:17 UTC",
   "benchmarks": {
     "tokenbatch_champion": {
-      "goodput_pct": 40.5,
-      "p99_latency_ms": 2048.53,
-      "sla_respect_pct": 40.5,
-      "gpu_savings_pct": 20.9
+      "goodput_pct": 41.0,
+      "p99_latency_ms": 2063.59,
+      "sla_respect_pct": 41.0,
+      "gpu_savings_pct": 22.4
     },
     "fcfs_baseline": {
       "goodput_pct": 33.5,
@@ -33,8 +33,8 @@
     "beats_fcfs": true,
     "beats_sjf": true,
     "beats_edf": true,
-    "p99_latency_reduction_ms": 13.49,
-    "gpu_efficiency_gain_pct": 20.9
+    "p99_latency_reduction_ms": -1.57,
+    "gpu_efficiency_gain_pct": 22.4
   },
   "proprietary_protection": "FULL_FORMULA_RESTRICTED_TO_COMMERCIAL_LICENSE",
   "license_purchase_url": "https://buy.polar.sh/polar_cl_XceignaL6bXyot2FQuNTP9d14PWdHCKoESuN62sF7m6"

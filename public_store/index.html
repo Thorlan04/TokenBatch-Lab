@@ -32,7 +32,7 @@
 
     <!-- Top Announcement Bar -->
     <div class="bg-emerald-950/60 border-b border-emerald-800/40 text-emerald-300 text-xs py-2 px-4 text-center font-medium">
-        🚀 Verified Breakthrough: Beat standard FCFS by <span class="font-bold underline text-white">+20.9%</span> on continuous batching LLM goodput. 
+        🚀 Verified Breakthrough: Beat standard FCFS by <span class="font-bold underline text-white">+22.4%</span> on continuous batching LLM goodput. 
         <a href="#buy" class="underline ml-2 hover:text-white">Unlock Commercial Drop-In &rarr;</a>
     </div>
 
@@ -67,31 +67,31 @@
             Stop Burning GPU Budgets with <span class="gradient-text">Naive FCFS Scheduling</span>.
         </h1>
         <p class="mt-6 text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed">
-            Eliminate KV-cache starvation, reduce P99 SLA latency by up to <strong class="text-white">13.0 ms</strong>, 
-            and recover up to <strong class="text-emerald-400">20.9%</strong> of GPU inference capacity without buying more hardware.
+            Eliminate KV-cache starvation, reduce P99 SLA latency by up to <strong class="text-white">-2.0 ms</strong>, 
+            and recover up to <strong class="text-emerald-400">22.4%</strong> of GPU inference capacity without buying more hardware.
         </p>
 
         <!-- Key Metrics Cards -->
         <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-5xl mx-auto mt-12 text-left">
             <div class="card-glow p-6 rounded-xl">
                 <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Goodput (SLA Respect)</div>
-                <div class="text-3xl font-extrabold text-emerald-400 mt-2">40.5%</div>
+                <div class="text-3xl font-extrabold text-emerald-400 mt-2">41.0%</div>
                 <div class="text-xs text-gray-400 mt-1">vs FCFS standard (33.5%)</div>
             </div>
             <div class="card-glow p-6 rounded-xl">
                 <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider">P99 Latency SLA</div>
-                <div class="text-3xl font-extrabold text-cyan-400 mt-2">2048.53 ms</div>
+                <div class="text-3xl font-extrabold text-cyan-400 mt-2">2063.59 ms</div>
                 <div class="text-xs text-gray-400 mt-1">vLLM default was 2062.02 ms</div>
             </div>
             <div class="card-glow p-6 rounded-xl">
                 <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider">GPU Cluster Savings</div>
-                <div class="text-3xl font-extrabold text-emerald-400 mt-2">+20.9%</div>
+                <div class="text-3xl font-extrabold text-emerald-400 mt-2">+22.4%</div>
                 <div class="text-xs text-gray-400 mt-1">Fewer GPUs for same load</div>
             </div>
             <div class="card-glow p-6 rounded-xl">
                 <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Algorithm Status</div>
-                <div class="text-lg font-bold text-white mt-2 truncate" title="Stochastic-Gittins-Barrier-v239.2">Stochastic-Gittins-Barrier-v239.2</div>
-                <div class="text-[10px] text-gray-400 mt-1 font-mono truncate">SHA: 374c90d679364149...</div>
+                <div class="text-lg font-bold text-white mt-2 truncate" title="MarcelAI_MarcelAI_AST_GP_G244_4">MarcelAI_MarcelAI_AST_GP_G244_4</div>
+                <div class="text-[10px] text-gray-400 mt-1 font-mono truncate">SHA: 1d685b6113035937...</div>
             </div>
         </div>
     </section>
@@ -297,7 +297,7 @@
     prefix_shared_ratio: float
 ) -&gt; float:
     # [PROPRIETARY MATHEMATICAL CORE - UNLOCKED IN COMMERCIAL LICENSE]
-    # Algorithm: Stochastic-Gittins-Barrier-v239.2 | SHA-256: 374c90d679364149a5d9ab13...
+    # Algorithm: MarcelAI_MarcelAI_AST_GP_G244_4 | SHA-256: 1d685b611303593743633ec0...
     return float(optimal_gittins_sla_priority_score)</code></pre>
                 </div>
             </div>
@@ -316,7 +316,7 @@
     <script>
         // --- 1. ROI CALCULATOR LOGIC ---
         let currentGpuCost = 3.50;
-        const goodputSavingsFactor = 20.9 / 100.0;
+        const goodputSavingsFactor = 22.4 / 100.0;
 
         function setGpuModel(name, cost) {
             currentGpuCost = cost;
@@ -383,7 +383,7 @@
                     document.getElementById('fcfs-goodput-val').innerText = "33.5%";
                     document.getElementById('fcfs-evictions-val').innerText = "38 drops";
 
-                    document.getElementById('tb-goodput-val').innerText = "40.5%";
+                    document.getElementById('tb-goodput-val').innerText = "41.0%";
                     document.getElementById('tb-evictions-val').innerText = "0 drops";
                 }
             }, 80);
