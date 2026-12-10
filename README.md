@@ -23,7 +23,7 @@ Default open-source inference engines (vLLM, TGI) default to **First-Come First-
 For an AI startup or enterprise running an **8x NVIDIA H100 cluster** ($3.00/GPU/hour = **$210,240/year**):
 - **vLLM Default FCFS**: Delivers **33.5% SLA Goodput** (requests processed strictly within SLA targets).
 - **Earliest-Deadline-First (EDF)**: Delivers **38.0% Goodput**.
-- **TokenBatch Champion (`MarcelAI_MarcelAI_AST_GP_G244_4`)**: Reaches **40.5% Goodput** (**+20.9% effective GPU serving capacity** vs FCFS).
+- **TokenBatch Champion (`MarcelAI_MarcelAI_AST_GP_G246_1`)**: Reaches **40.5% Goodput** (**+20.9% effective GPU serving capacity** vs FCFS).
 - **Financial Return**: Unlocks **$34,480 of equivalent extra GPU computing power** on the existing cluster without renting another H100 node.
 
 ---
@@ -37,7 +37,7 @@ Evaluated across **200 production-grade workload request traces** with log-norma
 | **vLLM Default FCFS** *(First-Come First-Served)* | `33.5%` | `2062.0 ms` | `75.0%` | Baseline | Default Engine Base |
 | **Shortest-Job-First (SJF)** *(Token Estimation)* | `35.0%` | `2046.3 ms` | `80.0%` | +4.5% GPU efficiency | Heuristic Baseline |
 | **Earliest-Deadline-First (EDF)** *(Classic Real-Time)* | `38.0%` | `2056.9 ms` | `84.5%` | +13.4% GPU efficiency | Industry Reference |
-| **TokenBatch Champion (`MarcelAI_MarcelAI_AST_GP_G244_4`)** | **`40.5%`** | **`2048.5 ms`** | **`88.0%`** | **+20.9% GPU efficiency (+6.58% vs EDF)** | **CERTIFIED CHAMPION** |
+| **TokenBatch Champion (`MarcelAI_MarcelAI_AST_GP_G246_1`)** | **`40.5%`** | **`2048.5 ms`** | **`88.0%`** | **+20.9% GPU efficiency (+6.58% vs EDF)** | **CERTIFIED CHAMPION** |
 
 ### Mathematical Core Innovations:
 1. **Approximated Stochastic Gittins Index**: Formulates optimal priority indices by dividing shared-prefix reward R_i by remaining bi-phasic service time S_i * (1 + kappa * ln(1 + decode/16)).
